@@ -1,2 +1,2 @@
 # my-new-Repo
-This my first Repository
+This is my first Repository
